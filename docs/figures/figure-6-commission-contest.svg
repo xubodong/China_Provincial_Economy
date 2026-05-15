@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-label="美团与京东外卖佣金竞争示意图">
+  <rect width="920" height="520" fill="#fbfcfe"/>
+  <text x="460" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">低佣金进入对在位平台定价权的约束</text>
+  <text x="460" y="82" text-anchor="middle" font-size="15" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">潜在进入者使商家获得替代选择，从而提高市场可竞争性</text>
+
+  <line x1="150" y1="410" x2="790" y2="410" stroke="#98a6b3" stroke-width="2"/>
+  <line x1="150" y1="130" x2="150" y2="410" stroke="#98a6b3" stroke-width="2"/>
+  <g stroke="#d7dee6" stroke-width="1">
+    <line x1="150" y1="354" x2="790" y2="354"/>
+    <line x1="150" y1="298" x2="790" y2="298"/>
+    <line x1="150" y1="242" x2="790" y2="242"/>
+    <line x1="150" y1="186" x2="790" y2="186"/>
+    <line x1="150" y1="130" x2="790" y2="130"/>
+  </g>
+  <g font-family="Microsoft YaHei, SimHei, Arial" font-size="13" fill="#66727f">
+    <text x="120" y="414" text-anchor="end">0%</text>
+    <text x="120" y="358" text-anchor="end">10%</text>
+    <text x="120" y="302" text-anchor="end">20%</text>
+    <text x="120" y="246" text-anchor="end">30%</text>
+    <text x="120" y="190" text-anchor="end">40%</text>
+    <text x="120" y="134" text-anchor="end">50%</text>
+  </g>
+
+  <rect x="235" y="186" width="130" height="224" rx="8" fill="#2f80ed"/>
+  <text x="300" y="171" text-anchor="middle" font-size="20" font-weight="700" fill="#1c4e80" font-family="Microsoft YaHei, SimHei, Arial">20%-40%</text>
+  <text x="300" y="443" text-anchor="middle" font-size="15" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">美团综合费率</text>
+  <text x="300" y="466" text-anchor="middle" font-size="13" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">商家反馈区间</text>
+
+  <rect x="500" y="382" width="130" height="28" rx="8" fill="#2e8b57"/>
+  <text x="565" y="366" text-anchor="middle" font-size="20" font-weight="700" fill="#2e6b43" font-family="Microsoft YaHei, SimHei, Arial">5%</text>
+  <text x="565" y="443" text-anchor="middle" font-size="15" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">京东低佣金</text>
+  <text x="565" y="466" text-anchor="middle" font-size="13" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">进入者约束</text>
+
+  <path d="M635 380 C690 330, 704 270, 704 210" fill="none" stroke="#f2994a" stroke-width="3"/>
+  <text x="723" y="247" font-size="14" fill="#9a5a13" font-family="Microsoft YaHei, SimHei, Arial">可竞争性提高</text>
+  <text x="723" y="270" font-size="14" fill="#9a5a13" font-family="Microsoft YaHei, SimHei, Arial">压缩高佣金空间</text>
+
+  <rect x="175" y="490" width="570" height="1" fill="#e1e7ee"/>
+</svg>

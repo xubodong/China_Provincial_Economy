@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-label="平台兼容与不兼容情形下价格利润消费者剩余和社会福利对比">
+  <rect width="920" height="520" fill="#fbfcfe"/>
+  <text x="460" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">互联互通的价格与福利效应</text>
+  <text x="460" y="82" text-anchor="middle" font-size="15" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">兼容扩大网络规模，但也可能削弱价格竞争</text>
+
+  <g font-family="Microsoft YaHei, SimHei, Arial">
+    <rect x="95" y="132" width="320" height="300" rx="14" fill="#ffffff" stroke="#d7dee6"/>
+    <text x="255" y="166" text-anchor="middle" font-size="21" font-weight="700" fill="#203040">不兼容</text>
+    <text x="255" y="196" text-anchor="middle" font-size="14" fill="#66727f">各平台只享受本平台网络</text>
+    <line x1="135" y1="222" x2="375" y2="222" stroke="#e1e7ee"/>
+    <text x="150" y="260" font-size="16" fill="#52616b">价格</text>
+    <text x="360" y="260" text-anchor="end" font-size="20" font-weight="700" fill="#2f80ed">3/4</text>
+    <text x="150" y="310" font-size="16" fill="#52616b">单个平台利润</text>
+    <text x="360" y="310" text-anchor="end" font-size="20" font-weight="700" fill="#2f80ed">3/8</text>
+    <text x="150" y="360" font-size="16" fill="#52616b">消费者剩余</text>
+    <text x="360" y="360" text-anchor="end" font-size="20" font-weight="700" fill="#2f80ed">v - 7/8</text>
+    <text x="150" y="410" font-size="16" fill="#52616b">社会福利</text>
+    <text x="360" y="410" text-anchor="end" font-size="20" font-weight="700" fill="#2f80ed">v - 1/8</text>
+
+    <rect x="505" y="132" width="320" height="300" rx="14" fill="#ffffff" stroke="#d7dee6"/>
+    <text x="665" y="166" text-anchor="middle" font-size="21" font-weight="700" fill="#203040">兼容</text>
+    <text x="665" y="196" text-anchor="middle" font-size="14" fill="#66727f">用户享受全市场网络规模</text>
+    <line x1="545" y1="222" x2="785" y2="222" stroke="#e1e7ee"/>
+    <text x="560" y="260" font-size="16" fill="#52616b">价格</text>
+    <text x="770" y="260" text-anchor="end" font-size="20" font-weight="700" fill="#2e8b57">1</text>
+    <text x="560" y="310" font-size="16" fill="#52616b">单个平台利润</text>
+    <text x="770" y="310" text-anchor="end" font-size="20" font-weight="700" fill="#2e8b57">1/2</text>
+    <text x="560" y="360" font-size="16" fill="#52616b">消费者剩余</text>
+    <text x="770" y="360" text-anchor="end" font-size="20" font-weight="700" fill="#2e8b57">v - 1</text>
+    <text x="560" y="410" font-size="16" fill="#52616b">社会福利</text>
+    <text x="770" y="410" text-anchor="end" font-size="20" font-weight="700" fill="#2e8b57">v</text>
+  </g>
+
+  <rect x="160" y="458" width="600" height="40" rx="20" fill="#e9eef3"/>
+  <text x="460" y="484" text-anchor="middle" font-size="15" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">结论：平台和社会整体偏好兼容，但消费者可能因价格上升而不一定受益。</text>
+</svg>

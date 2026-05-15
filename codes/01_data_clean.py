@@ -8,6 +8,8 @@ Outputs:
     data_clean/gdp_panel_long_2011_2024.csv
     data_clean/gdp_panel_wide_2011_2024.csv
     data_clean/provincial_indicators_2025_clean.csv
+    data_clean/gdp_panel.csv
+    data_clean/latest_year.csv
     data_clean/data_dictionary.csv
     output/data_quality_summary.md
 """
@@ -103,6 +105,7 @@ def clean_gdp_panel() -> pd.DataFrame:
 
     panel.to_csv(CLEAN / "gdp_panel_long_2011_2024.csv", index=False, encoding="utf-8-sig")
     wide.to_csv(CLEAN / "gdp_panel_wide_2011_2024.csv", index=False, encoding="utf-8-sig")
+    panel.to_csv(CLEAN / "gdp_panel.csv", index=False, encoding="utf-8-sig")
     return panel
 
 
@@ -175,6 +178,7 @@ def clean_2025_indicators() -> pd.DataFrame:
     ]
     clean = df[output_cols]
     clean.to_csv(CLEAN / "provincial_indicators_2025_clean.csv", index=False, encoding="utf-8-sig")
+    clean.to_csv(CLEAN / "latest_year.csv", index=False, encoding="utf-8-sig")
     return clean
 
 

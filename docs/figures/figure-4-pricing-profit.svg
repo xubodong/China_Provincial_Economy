@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-label="双边市场不同补贴结构下的平台利润对比">
+  <rect width="920" height="520" fill="#fbfcfe"/>
+  <text x="460" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">冷启动中的分而治之定价</text>
+  <text x="460" y="82" text-anchor="middle" font-size="15" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">补贴吸引力更强的一侧，向被吸引的一侧收费</text>
+
+  <line x1="150" y1="410" x2="790" y2="410" stroke="#98a6b3" stroke-width="2"/>
+  <line x1="150" y1="130" x2="150" y2="410" stroke="#98a6b3" stroke-width="2"/>
+  <g stroke="#d7dee6" stroke-width="1">
+    <line x1="150" y1="350" x2="790" y2="350"/>
+    <line x1="150" y1="290" x2="790" y2="290"/>
+    <line x1="150" y1="230" x2="790" y2="230"/>
+    <line x1="150" y1="170" x2="790" y2="170"/>
+  </g>
+  <g font-family="Microsoft YaHei, SimHei, Arial" font-size="13" fill="#66727f">
+    <text x="120" y="414" text-anchor="end">0</text>
+    <text x="120" y="354" text-anchor="end">700</text>
+    <text x="120" y="294" text-anchor="end">1400</text>
+    <text x="120" y="234" text-anchor="end">2100</text>
+    <text x="120" y="174" text-anchor="end">2800</text>
+  </g>
+
+  <rect x="270" y="374" width="140" height="36" rx="8" fill="#2f80ed"/>
+  <text x="340" y="359" text-anchor="middle" font-size="20" font-weight="700" fill="#1c4e80" font-family="Microsoft YaHei, SimHei, Arial">420</text>
+  <text x="340" y="443" text-anchor="middle" font-size="15" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">消费者免费</text>
+  <text x="340" y="466" text-anchor="middle" font-size="13" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">向 6 家商家收费</text>
+
+  <rect x="520" y="170" width="140" height="240" rx="8" fill="#2e8b57"/>
+  <text x="590" y="155" text-anchor="middle" font-size="20" font-weight="700" fill="#2e6b43" font-family="Microsoft YaHei, SimHei, Arial">2800</text>
+  <text x="590" y="443" text-anchor="middle" font-size="15" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">商家免费</text>
+  <text x="590" y="466" text-anchor="middle" font-size="13" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">向 100 位消费者收费</text>
+
+  <text x="470" y="504" text-anchor="middle" font-size="14" fill="#52616b" font-family="Microsoft YaHei, SimHei, Arial">本题中，单个商家对消费者侧产生的总吸引力为 300，远大于单个消费者的 3。</text>
+</svg>

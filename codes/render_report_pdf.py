@@ -80,7 +80,7 @@ def main() -> None:
 
     story = [
         Paragraph("中国省级经济面板数据整理与可视化", title),
-        paragraph("作业类型：小组作业<br/>小组成员：龙昊文、张梦洁、许博东、高一婷、沈婷婷、潘福璋、吴小飞、张璇<br/>作业编号：ex_Team01<br/>版本号：v1<br/>课程：数据分析与经济决策<br/>日期：2026-05-14", normal),
+        paragraph("作业类型：小组作业<br/>小组：第一组（G01）<br/>选题：中国省级经济面板数据整理与可视化<br/>小组成员：龙昊文（25210204）、潘福璋（25210218）、沈婷婷（25210230）、张璇（25210303）、许博东（25210269）、张梦洁（25210299）、吴小飞（25210261）、高一婷（25210134）<br/>作业编号：ex_Team01<br/>版本号：v1<br/>课程：数据分析与经济决策<br/>GitHub 仓库：https://github.com/xubodong/ds2026-G1-China_Provincial_Economy<br/>GitHub Pages：https://xubodong.github.io/ds2026-G1-China_Provincial_Economy/china_provincial_economy_dashboard.html<br/>日期：2026-05-15", normal),
         Spacer(1, 0.5 * cm),
         Paragraph("摘要", h1),
         paragraph("本文基于国家统计局国家数据平台数据，构建中国 31 个省级行政区经济数据集，并通过图表展示区域经济规模、产业结构、居民收入和 GDP 排名变化。结果显示，广东、江苏、山东、浙江继续处于全国 GDP 第一梯队；东部地区 GDP 占比约 52.4%；人均 GDP 与居民收入高度相关。", body),

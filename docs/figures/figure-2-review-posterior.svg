@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-label="无差评条件下产品为高质量的后验概率对比">
+  <rect width="920" height="520" fill="#fbfcfe"/>
+  <text x="460" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">评价样本量与信息可信度</text>
+  <text x="460" y="82" text-anchor="middle" font-size="15" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">无差评并不总是强信号，样本量和评价真实性共同决定后验概率</text>
+
+  <line x1="130" y1="410" x2="820" y2="410" stroke="#98a6b3" stroke-width="2"/>
+  <line x1="130" y1="140" x2="130" y2="410" stroke="#98a6b3" stroke-width="2"/>
+  <g font-family="Microsoft YaHei, SimHei, Arial" font-size="13" fill="#66727f">
+    <text x="104" y="414" text-anchor="end">0%</text>
+    <text x="104" y="360" text-anchor="end">20%</text>
+    <text x="104" y="306" text-anchor="end">40%</text>
+    <text x="104" y="252" text-anchor="end">60%</text>
+    <text x="104" y="198" text-anchor="end">80%</text>
+    <text x="104" y="144" text-anchor="end">100%</text>
+  </g>
+  <g stroke="#d7dee6" stroke-width="1">
+    <line x1="130" y1="356" x2="820" y2="356"/>
+    <line x1="130" y1="302" x2="820" y2="302"/>
+    <line x1="130" y1="248" x2="820" y2="248"/>
+    <line x1="130" y1="194" x2="820" y2="194"/>
+    <line x1="130" y1="140" x2="820" y2="140"/>
+  </g>
+
+  <rect x="210" y="159" width="120" height="251" rx="8" fill="#2f80ed"/>
+  <text x="270" y="146" text-anchor="middle" font-size="20" font-weight="700" fill="#1c4e80" font-family="Microsoft YaHei, SimHei, Arial">92.78%</text>
+  <text x="270" y="443" text-anchor="middle" font-size="15" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">大平台</text>
+  <text x="270" y="466" text-anchor="middle" font-size="13" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">5 人无差评</text>
+
+  <rect x="400" y="211" width="120" height="199" rx="8" fill="#2e8b57"/>
+  <text x="460" y="198" text-anchor="middle" font-size="20" font-weight="700" fill="#2e6b43" font-family="Microsoft YaHei, SimHei, Arial">73.53%</text>
+  <text x="460" y="443" text-anchor="middle" font-size="15" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">小平台</text>
+  <text x="460" y="466" text-anchor="middle" font-size="13" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">2 人无差评</text>
+
+  <rect x="590" y="240" width="120" height="170" rx="8" fill="#f2994a"/>
+  <text x="650" y="227" text-anchor="middle" font-size="20" font-weight="700" fill="#9a5a13" font-family="Microsoft YaHei, SimHei, Arial">62.87%</text>
+  <text x="650" y="443" text-anchor="middle" font-size="15" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">好评返现后</text>
+  <text x="650" y="466" text-anchor="middle" font-size="13" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">5 人无差评</text>
+
+  <text x="475" y="504" text-anchor="middle" font-size="14" fill="#52616b" font-family="Microsoft YaHei, SimHei, Arial">结论：交易量提高评价信号强度，返现诱导会污染评价系统。</text>
+</svg>

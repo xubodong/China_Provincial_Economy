@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-label="鸿蒙操作系统兼容策略演变路径">
+  <defs>
+    <marker id="arrow3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#52616b"/>
+    </marker>
+  </defs>
+  <rect width="920" height="520" fill="#f8faf9"/>
+  <text x="460" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">鸿蒙生态的兼容性策略转变</text>
+  <text x="460" y="82" text-anchor="middle" font-size="15" fill="#66727f" font-family="Microsoft YaHei, SimHei, Arial">从“借用既有网络效应”到“建立自主网络效应”</text>
+
+  <line x1="110" y1="250" x2="810" y2="250" stroke="#b7c1ca" stroke-width="4"/>
+  <path d="M110 250 L810 250" stroke="#52616b" stroke-width="2.2" marker-end="url(#arrow3)" fill="none"/>
+
+  <g font-family="Microsoft YaHei, SimHei, Arial">
+    <circle cx="170" cy="250" r="24" fill="#ffffff" stroke="#2f80ed" stroke-width="3"/>
+    <text x="170" y="314" text-anchor="middle" font-size="19" font-weight="700" fill="#203040">2020</text>
+    <rect x="70" y="126" width="200" height="84" rx="12" fill="#e8f3ff" stroke="#2f80ed"/>
+    <text x="170" y="158" text-anchor="middle" font-size="16" font-weight="700" fill="#1c4e80">发布初期</text>
+    <text x="170" y="184" text-anchor="middle" font-size="13" fill="#52616b">用户与开发者观望</text>
+
+    <circle cx="355" cy="250" r="24" fill="#ffffff" stroke="#2e8b57" stroke-width="3"/>
+    <text x="355" y="314" text-anchor="middle" font-size="19" font-weight="700" fill="#203040">2020-2023</text>
+    <rect x="255" y="318" width="200" height="84" rx="12" fill="#eef8ee" stroke="#2e8b57"/>
+    <text x="355" y="350" text-anchor="middle" font-size="16" font-weight="700" fill="#2e6b43">兼容 Android</text>
+    <text x="355" y="376" text-anchor="middle" font-size="13" fill="#52616b">降低迁移成本</text>
+
+    <circle cx="565" cy="250" r="24" fill="#ffffff" stroke="#f2994a" stroke-width="3"/>
+    <text x="565" y="314" text-anchor="middle" font-size="19" font-weight="700" fill="#203040">2024 起</text>
+    <rect x="465" y="126" width="200" height="84" rx="12" fill="#fff5e6" stroke="#f2994a"/>
+    <text x="565" y="158" text-anchor="middle" font-size="16" font-weight="700" fill="#9a5a13">鸿蒙 NEXT</text>
+    <text x="565" y="184" text-anchor="middle" font-size="13" fill="#52616b">推动原生应用生态</text>
+
+    <circle cx="750" cy="250" r="24" fill="#ffffff" stroke="#7f56d9" stroke-width="3"/>
+    <text x="750" y="314" text-anchor="middle" font-size="19" font-weight="700" fill="#203040">2025</text>
+    <rect x="650" y="318" width="200" height="84" rx="12" fill="#f3efff" stroke="#7f56d9"/>
+    <text x="750" y="350" text-anchor="middle" font-size="16" font-weight="700" fill="#5a3ba0">接近临界规模</text>
+    <text x="750" y="376" text-anchor="middle" font-size="13" fill="#52616b">份额提升、开发者跟进</text>
+  </g>
+
+  <rect x="160" y="440" width="600" height="40" rx="20" fill="#e9eef3"/>
+  <text x="460" y="466" text-anchor="middle" font-size="15" fill="#203040" font-family="Microsoft YaHei, SimHei, Arial">经济逻辑：早期兼容帮助进入，后期不兼容强化生态控制权。</text>
+</svg>

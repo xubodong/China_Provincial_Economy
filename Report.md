@@ -3,11 +3,23 @@
 ## 首页信息
 
 - 作业类型：小组作业
-- 小组成员：龙昊文、张梦洁、许博东、高一婷、沈婷婷、潘福璋、吴小飞、张璇
+- 小组：第一组（G01）
+- 选题：中国省级经济面板数据整理与可视化
+- 小组成员：
+  - 龙昊文（25210204）
+  - 潘福璋（25210218）
+  - 沈婷婷（25210230）
+  - 张璇（25210303）
+  - 许博东（25210269）
+  - 张梦洁（25210299）
+  - 吴小飞（25210261）
+  - 高一婷（25210134）
 - 作业编号：ex_Team01
 - 版本号：v1
 - 课程：数据分析与经济决策
-- 日期：2026-05-14
+- GitHub 仓库：<https://github.com/xubodong/ds2026-G1-China_Provincial_Economy>
+- GitHub Pages：<https://xubodong.github.io/ds2026-G1-China_Provincial_Economy/china_provincial_economy_dashboard.html>
+- 日期：2026-05-15
 
 ## 摘要
 

@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CLEAN = ROOT / "data_clean"
 OUTPUT = ROOT / "output"
 HTML_PATH = OUTPUT / "china_provincial_economy_dashboard.html"
+MAP_ALIAS_PATH = OUTPUT / "fig_gdp_map.html"
 
 
 def records_to_json(records) -> str:
@@ -278,6 +279,7 @@ def main() -> None:
 <div class="header">
   <div class="header-meta">
     <span>项目编号：T-B3</span>
+    <span>小组：G01</span>
     <span>作业编号：ex_Team01</span>
     <span>数据区间：2011-2025</span>
     <span>版本：v1</span>
@@ -285,8 +287,10 @@ def main() -> None:
   <h1>中国省级经济面板数据整理与可视化</h1>
   <div class="team-card">
     <div><strong>作业类型：</strong>小组作业</div>
-    <div><strong>小组成员：</strong>龙昊文、张梦洁、许博东、高一婷、沈婷婷、潘福璋、吴小飞、张璇</div>
+    <div><strong>小组成员：</strong>龙昊文（25210204）、潘福璋（25210218）、沈婷婷（25210230）、张璇（25210303）、许博东（25210269）、张梦洁（25210299）、吴小飞（25210261）、高一婷（25210134）</div>
     <div><strong>课程：</strong>数据分析与经济决策</div>
+    <div><strong>仓库地址：</strong><a href="https://github.com/xubodong/ds2026-G1-China_Provincial_Economy" target="_blank" style="color:#fff">https://github.com/xubodong/ds2026-G1-China_Provincial_Economy</a></div>
+    <div><strong>GitHub Pages：</strong><a href="https://xubodong.github.io/ds2026-G1-China_Provincial_Economy/china_provincial_economy_dashboard.html" target="_blank" style="color:#fff">https://xubodong.github.io/ds2026-G1-China_Provincial_Economy/china_provincial_economy_dashboard.html</a></div>
   </div>
   <p>基于国家统计局国家数据平台数据，整理 31 个省级行政区的 GDP、产业结构、消费、收入与人口指标，展示区域经济分布、增长趋势和结构差异。</p>
   <span class="badge">数据来源：国家统计局国家数据平台： https://data.stats.gov.cn</span>
@@ -445,7 +449,7 @@ def main() -> None:
   <div id="notes" class="section">
     <div class="section-header"><div class="section-num">7</div><div><div class="section-title">数据说明与方法论</div><div class="section-desc">数据来源、清洗规则、局限性和政策含义</div></div></div>
     <div class="grid-2">
-      <div class="chart-card"><div class="chart-title">作业信息</div><ul style="padding-left:20px;font-size:14px;line-height:2"><li>作业类型：小组作业</li><li>作业编号：ex_Team01</li><li>版本号：v1</li><li>小组成员：龙昊文、张梦洁、许博东、高一婷、沈婷婷、潘福璋、吴小飞、张璇</li></ul></div>
+      <div class="chart-card"><div class="chart-title">作业信息</div><ul style="padding-left:20px;font-size:14px;line-height:2"><li>作业类型：小组作业</li><li>小组：第一组（G01）</li><li>项目编号：T-B3</li><li>选题：中国省级经济面板数据整理与可视化</li><li>作业编号：ex_Team01</li><li>版本号：v1</li><li>小组成员：龙昊文（25210204）、潘福璋（25210218）、沈婷婷（25210230）、张璇（25210303）、许博东（25210269）、张梦洁（25210299）、吴小飞（25210261）、高一婷（25210134）</li><li>仓库地址：<a href="https://github.com/xubodong/ds2026-G1-China_Provincial_Economy" target="_blank" style="color:var(--secondary)">https://github.com/xubodong/ds2026-G1-China_Provincial_Economy</a></li><li>GitHub Pages：<a href="https://xubodong.github.io/ds2026-G1-China_Provincial_Economy/china_provincial_economy_dashboard.html" target="_blank" style="color:var(--secondary)">https://xubodong.github.io/ds2026-G1-China_Provincial_Economy/china_provincial_economy_dashboard.html</a></li></ul></div>
       <div class="chart-card"><div class="chart-title">数据来源</div><ul style="padding-left:20px;font-size:14px;line-height:2"><li>国家统计局国家数据平台：<a href="https://data.stats.gov.cn" target="_blank" style="color:var(--secondary)">https://data.stats.gov.cn</a></li></ul></div>
       <div class="chart-card"><div class="chart-title">清洗规则</div><ul style="padding-left:20px;font-size:14px;line-height:2"><li>省份名称统一为简称，并保留全称字段</li><li>金额类指标统一为亿元</li><li>人口为万人，收入为元，比例为百分比</li><li>未披露指标保留为空值，不做插值</li></ul></div>
       <div class="chart-card"><div class="chart-title">局限性</div><ul style="padding-left:20px;font-size:14px;line-height:2"><li>GDP 面板与 2025 横截面来自不同整理口径</li><li>2025 年数据为初步统计数</li><li>部分省份社消、城镇化率、人口自然增长率存在缺失</li></ul></div>
@@ -454,7 +458,7 @@ def main() -> None:
   </div>
 </div>
 
-<div class="footer">中国省级经济面板数据整理与可视化 · ex_Team01 · 小组成员：龙昊文、张梦洁、许博东、高一婷、沈婷婷、潘福璋、吴小飞、张璇 · 数据来源：国家统计局国家数据平台： https://data.stats.gov.cn</div>
+<div class="footer">中国省级经济面板数据整理与可视化 · G01 · T-B3 · ex_Team01 · 小组成员：龙昊文（25210204）、潘福璋（25210218）、沈婷婷（25210230）、张璇（25210303）、许博东（25210269）、张梦洁（25210299）、吴小飞（25210261）、高一婷（25210134） · 数据来源：国家统计局国家数据平台： https://data.stats.gov.cn</div>
 
 <script>
 const YEARS = {records_to_json(years)};
@@ -639,6 +643,7 @@ init();
 </html>
 """
     HTML_PATH.write_text(html, encoding="utf-8")
+    MAP_ALIAS_PATH.write_text(html, encoding="utf-8")
     print(HTML_PATH)
 
 

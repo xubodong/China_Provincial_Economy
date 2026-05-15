@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import shutil
 
 import matplotlib.pyplot as plt
 import pandas as pd
@@ -165,6 +166,49 @@ def plot_growth_heatmap(panel: pd.DataFrame) -> None:
     savefig("fig07_gdp_growth_heatmap.png")
 
 
+def plot_region_growth_comparison(panel: pd.DataFrame, ind: pd.DataFrame) -> None:
+    region_map = ind.set_index("province")["region"].to_dict()
+    df = panel.copy()
+    df["region"] = df["province"].map(region_map)
+    region_avg = (
+        df.dropna(subset=["gdp_growth_yoy_pct", "region"])
+        .groupby(["region", "year"], observed=True)["gdp_growth_yoy_pct"]
+        .mean()
+        .reset_index()
+    )
+
+    plt.figure(figsize=(10.5, 5.8))
+    for region, group in region_avg.groupby("region", observed=True):
+        group = group.sort_values("year")
+        plt.plot(
+            group["year"],
+            group["gdp_growth_yoy_pct"],
+            label=region,
+            color=REGION_COLORS.get(region, "#666666"),
+            linewidth=2,
+            marker="o",
+            markersize=4,
+        )
+    plt.axhline(0, color="#666666", linewidth=0.8, alpha=0.5)
+    plt.title("2012-2024 年四大区域 GDP 平均名义增速对比")
+    plt.xlabel("年份")
+    plt.ylabel("GDP 名义增速（%）")
+    plt.xticks(sorted(region_avg["year"].unique()), rotation=45)
+    plt.legend(frameon=True, ncol=4)
+    savefig("fig_coastal_inland.png")
+
+
+def write_required_aliases() -> None:
+    aliases = {
+        "fig07_gdp_growth_heatmap.png": "fig_gdp_heatmap.png",
+        "fig06_gdp_rank_change.png": "fig_growth_rank.png",
+    }
+    for source, target in aliases.items():
+        source_path = OUTPUT / source
+        if source_path.exists():
+            shutil.copyfile(source_path, OUTPUT / target)
+
+
 def main() -> None:
     setup_style()
     panel = pd.read_csv(CLEAN / "gdp_panel_long_2011_2024.csv", encoding="utf-8-sig")
@@ -177,9 +221,10 @@ def main() -> None:
     plot_gdp_trends(panel)
     plot_rank_change(panel)
     plot_growth_heatmap(panel)
+    plot_region_growth_comparison(panel, ind)
+    write_required_aliases()
     print("Visualization completed.")
 
 
 if __name__ == "__main__":
     main()
-

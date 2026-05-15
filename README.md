@@ -1,14 +1,26 @@
-# 中国省级经济面板数据整理与可视化
+﻿# 中国省级经济面板数据整理与可视化
 
 ## 作业信息
 
 - 作业类型：小组作业
-- 小组成员：龙昊文、张梦洁、许博东、高一婷、沈婷婷、潘福璋、吴小飞、张璇
+- 小组：第一组（G01）
+- 选题：中国省级经济面板数据整理与可视化
+- 小组成员：
+  - 龙昊文（25210204）
+  - 潘福璋（25210218）
+  - 沈婷婷（25210230）
+  - 张璇（25210303）
+  - 许博东（25210269）
+  - 张梦洁（25210299）
+  - 吴小飞（25210261）
+  - 高一婷（25210134）
 - 作业编号：ex_Team01
 - 版本号：v1
 - 课程：数据分析与经济决策
 - 项目主题：中国省级经济面板数据整理与可视化
 - 截止时间：2026-05-16 21:30
+- GitHub 仓库：<https://github.com/xubodong/ds2026-G1-China_Provincial_Economy>
+- GitHub Pages：<https://xubodong.github.io/ds2026-G1-China_Provincial_Economy/china_provincial_economy_dashboard.html>
 
 ## 项目说明
 
@@ -32,11 +44,12 @@
 ├── output
 ├── prompts
 ├── .vscode
-├── 01_data_clean.ipynb
-├── 02_EDA_analysis.ipynb
+├── 01_get_data.ipynb
+├── 02_data_clean.ipynb
+├── 03_analysis_visualization.ipynb
 ├── environment.yml
 ├── requirements.txt
-├── README.md
+├── readme.md
 └── Report.md
 ```
 
@@ -101,7 +114,13 @@ python -m ipykernel install --user --name ds2026 --display-name "Python (ds2026)
 - `data_clean/gdp_panel_long_2011_2024.csv`
 - `data_clean/gdp_panel_wide_2011_2024.csv`
 - `data_clean/provincial_indicators_2025_clean.csv`
+- `data_clean/gdp_panel.csv`
+- `data_clean/latest_year.csv`
 - `data_clean/data_dictionary.csv`
+- `output/fig_gdp_map.html`
+- `output/fig_gdp_heatmap.png`
+- `output/fig_growth_rank.png`
+- `output/fig_coastal_inland.png`
 - `output/fig01_2025_gdp_top15.png`
 - `output/fig02_2025_region_gdp_share.png`
 - `output/fig03_2025_sector_structure.png`
@@ -111,6 +130,19 @@ python -m ipykernel install --user --name ds2026 --display-name "Python (ds2026)
 - `output/fig07_gdp_growth_heatmap.png`
 - `output/china_provincial_economy_dashboard.html`
 - `output/data_quality_summary.md`
+
+## 小组分工
+
+| 成员 | 学号 | 分工 |
+|---|---|---|
+| 龙昊文 | 25210204 | 项目统筹、报告整合、结果审核 |
+| 潘福璋 | 25210218 | 数据来源核对、原始数据整理 |
+| 沈婷婷 | 25210230 | 数据清洗、变量字典与质量检查 |
+| 张璇 | 25210303 | 探索性分析、指标解释 |
+| 许博东 | 25210269 | 可视化图表设计与输出 |
+| 张梦洁 | 25210299 | HTML 看板与报告排版 |
+| 吴小飞 | 25210261 | 代码复现、环境检查 |
+| 高一婷 | 25210134 | README、AI 使用记录与提交材料检查 |
 
 ## 数据质量说明
 
