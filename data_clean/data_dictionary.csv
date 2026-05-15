@@ -1,0 +1,26 @@
+﻿variable,description,unit
+province,省份简称,文本
+province_full,省份全称,文本
+year,年份,年
+region,区域分类,东部/中部/西部/东北
+gdp_100m,地区生产总值,亿元
+gdp_growth_yoy_pct,GDP 同比增速，按 GDP 面板计算,%
+gdp_growth_pct,GDP 实际增速,%
+per_capita_gdp_yuan,按 GDP 和常住人口计算的人均 GDP,元/人
+primary_industry_100m,第一产业增加值,亿元
+secondary_industry_100m,第二产业增加值,亿元
+tertiary_industry_100m,第三产业增加值,亿元
+primary_share_pct,第一产业占 GDP 比重,%
+secondary_share_pct,第二产业占 GDP 比重,%
+tertiary_share_pct,第三产业占 GDP 比重,%
+population_10k,年末常住人口,万人
+urbanization_pct,常住人口城镇化率,%
+natural_growth_per_mille,人口自然增长率,‰
+disposable_income_yuan,全体居民人均可支配收入,元
+urban_income_yuan,城镇居民人均可支配收入,元
+rural_income_yuan,农村居民人均可支配收入,元
+retail_sales_100m,社会消费品零售总额,亿元
+retail_growth_pct,社会消费品零售总额增速,%
+fixed_asset_investment_growth_pct,固定资产投资增速,%
+public_budget_revenue_100m,一般公共预算收入,亿元
+fiscal_revenue_growth_pct,财政收入增速,%
